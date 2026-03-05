@@ -110,6 +110,7 @@ Many [search engines](#search-engines) and [repositories](#preprint-servers-and-
 * [Zotero](https://www.zotero.org/) 🔓 - An open-source reference manager. It supports many backends for backup and it is extensible with many plugins. Require registration for online use, which remains limited
 * [Mendeley](https://www.mendeley.com/) [Elsivier] 📝 - Elsivier solution for reference management with both online interface and offline client
 * [EndNote](https://endnote.com/) [Clarivate] 💵 - Clarivate solution for reference management
+* [CiteMe](https://citeme.app) 🔓 - AI-powered academic citation generator. Searches 11+ databases (OpenAlex, PubMed, Semantic Scholar, etc.) and formats in 40+ citation styles. Available as web app, browser extension, Google Docs add-on and Word add-in
 
 ## Researcher identities
 * [ORCID](https://orcid.org/) 📝 - Unique identifier for researchers. Often available as login method for website for researchers
