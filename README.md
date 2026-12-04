@@ -117,6 +117,7 @@ Many [search engines](#search-engines) and [repositories](#preprint-servers-and-
 
 ## Crowd editing
 * [Overleaf](https://www.overleaf.com/) 📝 - Online collaborative LaTeX editor 
+* [Bibby](https://trybibby.com) 📝 - Online AI LaTeX editor for researchers: find and cite sources, AI co-author for writing, AI paper review, real-time collaboration. Free to start
 * [Google Docs](https://docs.google.com/) [Google] 📝 - Online collaborative office suite
 * [Office365](https://www.office.com/) [Microsoft] 💵 - Online collaborative office suite
 * [Collabora Online](https://www.collaboraoffice.com/) 🔓💵 - Online open-source collaborative office suite. It is possible to self-host Collabora and integrate it with NextCloud/OwnCloud
