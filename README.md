@@ -71,6 +71,7 @@ These are additional resources which search internet for pdf version of articles
 
 * [unpaywall](http://unpaywall.org/) [OurResearch] 🔓 - A browser plugin for Chrome and Firefox which, when the webpage of an article is opened, shows if there is a pdf available on internet
 * [EndNoteClick](https://click.endnote.com/) [Clarivate] 📝 - A browser plugin for Chrome and Firefox which, when the webpage of an article is opened, shows if there is a pdf available on internet
+* [TwinRead](https://twinread.cloud/en/pubmed-reading) - Chrome extension for reading PubMed abstracts and PubMed Central articles with the original text alongside the translation. The guide includes a sample PMID and a public PMC full-text lookup.
 * [sci-hub](https://sci-hub.ru/) 🏴‍☠️ - A website which recover papers pdf from publishers sites, thanks to researchers that have shared their credentials
 * [LibGen](https://libgen.fun/) 🏴‍☠️ - Library Genesis. An online library built over year by the upload of many researchers
 * [ZLibrary](https://z-lib.org/) 🏴‍☠️ - An alternative to Library Genesis. Often accessible by [mirror](https://1lib.domains/)
