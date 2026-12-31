@@ -143,5 +143,6 @@ Many [search engines](#search-engines) and [repositories](#preprint-servers-and-
 ### Open peer review and research integrity
 * [PubPeer](https://pubpeer.com/) - An archive of comments to articles to point out errors and strange choices. In other words a post-publication peer-review site
 * [Retraction Watch](https://retractionwatch.com/) 🔓 - A blog on retracted papers which maintains a dataset of retracted papers
+* [Protomatter](https://atavacron.com/protomatter/references/) [Atavacron Labs] - Checks pasted DOIs and PMIDs against Crossref and Europe PMC for official retractions, expressions of concern and corrections.
 ### Learning Resources
 * [Open Science MOOC](https://opensciencemooc.eu/) - Legacy resource on open science. Appear to not be managed anymore
